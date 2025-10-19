@@ -1,0 +1,9 @@
+# if you want to got to advance use this
+
+pip install gtts
+
+from gtts import gtts
+
+def speak(text):
+    engine.say(txt)
+    engine.runAndWait()
