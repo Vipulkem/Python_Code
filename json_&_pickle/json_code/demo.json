@@ -1,0 +1,10 @@
+{
+    "name": "Bhawna",
+    "Age": 18,
+    "subject": [
+        "Bio",
+        "Physics",
+        "Chemistry"
+    ],
+    "is_Active": true
+}

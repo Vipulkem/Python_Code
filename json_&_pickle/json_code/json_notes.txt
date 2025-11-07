@@ -1,0 +1,42 @@
+🧾 What is a JSON File?
+	JSON stands for JavaScript Object Notation.
+It is a lightweight data format used to store and exchange data between systems — especially between a server and a web application.
+	A JSON file typically has the .json extension and contains data in key–value pairs (similar to Python dictionaries). Example:-
+	{
+	  "name": "Tushar Singh",
+	  "age": 20,
+	  "skills": ["Python", "Data Analysis", "Machine Learning"],
+	  "is_active": true
+	}
+	 💡 Uses of JSON File
+
+
+Data Exchange:
+Used to send and receive data between a client (browser/app) and a server (API).
+
+Configuration Files:
+Many tools and frameworks (like VS Code, Django, or Node.js) use JSON for configuration (e.g., settings.json, package.json).
+
+API Communication:
+Almost all modern web APIs send responses in JSON format.
+
+Data Storage:
+Simple data can be stored locally in .json files for quick access.
+
+Serialization:
+JSON allows you to convert objects into text format, which makes it easy to save or transmit them.
+
+Cross-Language Compatibility:
+JSON is supported by almost all programming languages (Python, Java, C#, JavaScript, etc.).
+ 🐍 Example in Python
+Reading a JSON file:
+
+import json  with open("data.json", "r") as file:
+      data = json.load(file) print(data) 
+
+
+Writing to a JSON file:
+
+import json  data = {"name": "Vipul", "age": 25, "city": "Lucknow"}
+	with open("data.json", "w") as file:
+	json.dump(data, file, indent=4) 
